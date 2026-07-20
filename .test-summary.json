@@ -1,0 +1,14 @@
+{
+  "total": 10,
+  "passing": 10,
+  "spec_files": [
+    "tests/leads.spec.ts",
+    "tests/pipeline.spec.ts",
+    "tests/research.spec.ts",
+    "tests/hot-lead.spec.ts",
+    "tests/cold-lead.spec.ts",
+    "tests/resilience.spec.ts",
+    "tests/byok.spec.ts",
+    "tests/settings.spec.ts"
+  ]
+}
