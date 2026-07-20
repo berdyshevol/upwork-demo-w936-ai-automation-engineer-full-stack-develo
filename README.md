@@ -1,5 +1,10 @@
 # LeadFlow — Multi-Agent Lead Triage
 
+## Live demo
+
+https://upwork-demo-w936-ai-automation-engi.vercel.app
+
+
 A fast, end-to-end demo of a Claude-powered, multi-agent pipeline for inbound lead triage: **Research → Scoring → Routing**, with RAG-style knowledge-base retrieval, a simulated Slack brief, and a simulated CRM log — the visible core of a heavier n8n/CRM automation, without the infra.
 
 ## What it demonstrates
